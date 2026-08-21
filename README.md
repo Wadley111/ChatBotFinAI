@@ -1,5 +1,5 @@
 # ChatBotFinAI
-Olá! Eu sou [Seu Nome] 👋
+Olá! Eu sou Wadley
 
 
 
@@ -23,6 +23,6 @@ Sou um Desenvolvedor Front-end / Estudante de Analise e desenvolvimento de siste
 
 ### 🚀 Projetos em Destaque
 
-*  [Nome do Projeto 1](link) - Breve descrição do que foi feito e tecnologias usadas.
+*  [ChatBotFinAI](link) - Breve descrição do que foi feito e tecnologias usadas.
 
-*  [Nome do Projeto 2](link) - Breve descrição do que foi feito e tecnologias usadas.
+
