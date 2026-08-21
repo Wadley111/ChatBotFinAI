@@ -1,11 +1,28 @@
 # ChatBotFinAI
-<center><h1>CHAT BOT PARA AUXILAR FINANCIAS</h1></center>
-<H2>FIN.AI</H2>
-<p>Irá ajudar o usuário nas questões financeiras,
-a ter mais controle de seu gastos, dando dicas práticas com tom claro e simples 💸</p>
-<H3>CREDITOS:
-GUSTAVO MENEZES
-JULIA KITANO
-WEDLEY
-RAISSA
-ANTONIO</H3>
+Olá! Eu sou [Seu Nome] 👋
+
+
+
+### 👨‍💻 Quem sou eu
+
+Sou um Desenvolvedor Front-end / Estudante de Analise e desenvolvimento de sistemas, apaixonado por criar soluções inovadoras e resolver problemas complexos. Atualmente, estou focado em aprimorar minhas habilidades em Front-End e sempre em busca de novos desafios!
+
+
+
+### 🛠️ Linguagens e Ferramentas
+
+*  **Front-end:** HTML, CSS, JavaScript, React
+
+*  **Back-end:** Python, Node.js
+
+*  **Design:** Figma
+
+*  **Outros:** Git, Metodologias Ágeis
+
+
+
+### 🚀 Projetos em Destaque
+
+*  [Nome do Projeto 1](link) - Breve descrição do que foi feito e tecnologias usadas.
+
+*  [Nome do Projeto 2](link) - Breve descrição do que foi feito e tecnologias usadas.
