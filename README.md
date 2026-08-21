@@ -23,6 +23,6 @@ Sou um Desenvolvedor Front-end / Estudante de Analise e desenvolvimento de siste
 
 ### 🚀 Projetos em Destaque
 
-*  [ChatBotFinAI](link) - Breve descrição do que foi feito e tecnologias usadas.
+*  [ChatBotFinAI](README.md) - Breve descrição do que foi feito e tecnologias usadas.
 
 
